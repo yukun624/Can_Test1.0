@@ -1,0 +1,14 @@
+INPUT(
+./release\main.o
+./release\mainwindow.o
+./release\canthread.o
+./release\canparamsetting.o
+./release\protocolthrend.o
+./release\cansendthread.o
+./release\qrc_resonrces.o
+./release\moc_mainwindow.o
+./release\moc_canthread.o
+./release\moc_canparamsetting.o
+./release\moc_protocolthrend.o
+./release\moc_cansendthread.o
+);
